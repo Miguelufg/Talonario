@@ -17,7 +17,7 @@ public class TaloanrioServiceImpl {
 
 	        // OJO: en tu código original la sentencia tenía 3 columnas,
 	        // pero estabas intentando insertar 4 valores.
-	        String sql = "INSERT INTO estudiante(carnet, nombres, descripcion, estado) VALUES (?,?,?,?)";
+	        String sql = "UPDATE talonario set descripcion=?, fecha=?, estado=? WHERE carnet=?";
 
 	        try {
 	            con = conexion.getConexion();
